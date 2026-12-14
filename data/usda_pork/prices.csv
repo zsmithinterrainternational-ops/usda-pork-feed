@@ -75836,3 +75836,91 @@ report_date,section,item,total_lbs,low,high,wavg
 2026-12-11,Variety Cuts,Trimmed Neckbones Poly,55830,58,76,65.22
 2026-12-11,Variety Cuts,"Trimmed Neckbones Poly, FZN",127230,30,68.31,32.19
 2026-12-11,Variety Cuts,Untrimmed Neckbones Poly,9206,63,100,81.19
+2026-12-14,Added Ingredients Cuts,AI Bnls CC Strap Off,118270,139.5,196,143.62
+2026-12-14,Added Ingredients Cuts,AI Boneless Sirloin,54051,123.5,127.5,123.96
+2026-12-14,Added Ingredients Cuts,AI Picnic Cushion Meat Vac,10317,127.5,189,135.88
+2026-12-14,Belly Cuts,Derind Belly 13-17#,159103,102.63,131.5,109.26
+2026-12-14,Belly Cuts,Derind Belly 9-13#,37709,112,131.5,119.48
+2026-12-14,Belly Cuts,Derind Belly 9-13# Boxed,9182,186,238,213.11
+2026-12-14,Belly Cuts,Skin-on Belly 10-12#,5641,103.78,107.64,106.24
+2026-12-14,Belly Cuts,Skin-on Belly 12-14#,5800,107.64,116.64,110.74
+2026-12-14,Butt Cuts,1/4 Trim Bnls Butt VAC,469739,113,168.56,129.73
+2026-12-14,Butt Cuts,1/4 Trim Butt 1 Pc VAC,39420,102,114.7,108.74
+2026-12-14,Butt Cuts,1/4 Trim Butt Combo,15369,68.39,91,82.17
+2026-12-14,Butt Cuts,1/4 Trim Butt Paper,12190,115.9,120.5,119.46
+2026-12-14,Butt Cuts,1/4 Trim Butt VAC,552176,86.5,140.97,100.47
+2026-12-14,Butt Cuts,1/4 Trim Steak Ready Butt Vac,255991,128.82,134.28,131.72
+2026-12-14,Butt Cuts,1/8 Trim Steak Ready Butt 1 Pc Vac,13024,114.8,116.6,114.92
+2026-12-14,Ham Cuts,17-20 Boxed Vac Pack,13532,119.6,165,144.06
+2026-12-14,Ham Cuts,17-20# Trmd Selected Ham,10000,63.5,70.64,69.21
+2026-12-14,Ham Cuts,20-23 Ham Boxed,5377,90.5,96,94.85
+2026-12-14,Ham Cuts,20-23# Trmd Selected Ham,41802,48,70.64,60.3
+2026-12-14,Ham Cuts,23-27# Trmd Selected Ham,1497036,48,78.07,57.8
+2026-12-14,Ham Cuts,3 Muscle Ham to Blue,86274,138.89,161.5,155.85
+2026-12-14,Ham Cuts,Inner Shank Boxed,4500,161.5,168,164.53
+2026-12-14,Ham Cuts,Insides,134119,108.79,135,121.92
+2026-12-14,Ham Cuts,Insides (RED) Combo,101997,130,188,176.86
+2026-12-14,Ham Cuts,Knuckles,110400,108.79,183,121.98
+2026-12-14,Ham Cuts,Knuckles (RED) Combo,44000,149.6,188,179.83
+2026-12-14,Ham Cuts,Outsides,28726,108.79,146.6,117.89
+2026-12-14,Ham Cuts,Outsides (RED) Combo,102000,149.6,188,182.52
+2026-12-14,Ham Cuts,Shanks Bone In Boxed,4236,125,191.5,153.1
+2026-12-14,Jowl Cuts,Skinned Boxed,4020,109.6,118,114.25
+2026-12-14,Jowl Cuts,Skinned Combo,19352,77.5,91.31,84.64
+2026-12-14,Loin Cuts,1/4 Trimmed Loin Combo,359231,57,72.64,61.76
+2026-12-14,Loin Cuts,1/4 Trimmed Loin VAC,338801,65,84,68.51
+2026-12-14,Loin Cuts,1/8 Trimmed Loin Paper,7220,92.5,98.5,93.79
+2026-12-14,Loin Cuts,1/8 Trimmed Loin VAC,149865,72.5,102.5,83.72
+2026-12-14,Loin Cuts,"B-In CC, Tender-in, FLON Loin",35909,106.2,131.68,112.3
+2026-12-14,Loin Cuts,Backribs 2.0#/up,39010,220,250.76,236.26
+2026-12-14,Loin Cuts,Backribs 2.0#/up 1 Pc Vac,50684,230,257.64,240.75
+2026-12-14,Loin Cuts,Blade Ends,4924,72,106.5,82.55
+2026-12-14,Loin Cuts,Bnls CC Strap-off,214619,128,159.5,147.26
+2026-12-14,Loin Cuts,Bnls CC Strap-on,299200,96,148.02,105.45
+2026-12-14,Loin Cuts,"Bnls CC Strap-on, 1/2 cut",37003,115,125,120.93
+2026-12-14,Loin Cuts,"Bone-in CC, Tender-in Loin VAC",79133,117.82,168.25,121.16
+2026-12-14,Loin Cuts,Bone-in Sirloin,199164,57.15,71,63.76
+2026-12-14,Loin Cuts,"Bone-in Sirloin, FZN",7721,30,64,36.61
+2026-12-14,Loin Cuts,Boneless Sirloin,258471,80.6,140,86.68
+2026-12-14,Loin Cuts,Tenderloin,145779,140,194,179.94
+2026-12-14,Loin Cuts,"Tenderloin, 1 pc vac",2165,158.25,192.25,176.02
+2026-12-14,Picnic Cuts,Picnic Cushion Meat Combo,64000,100,110.1,103.28
+2026-12-14,Picnic Cuts,Picnic Cushion Meat Vac,297614,104,152.47,112.59
+2026-12-14,Picnic Cuts,RS Smoker Trim Picnic Combo,6431,73.5,88.36,83.57
+2026-12-14,Picnic Cuts,SS Smoker Trim Picnic 1 Pc Vac,42835,80,124.5,104.06
+2026-12-14,Picnic Cuts,SS Smoker Trim Picnic Paper/Poly,5421,101.54,106.5,105.27
+2026-12-14,Picnic Cuts,SS Smoker Trim Picnic VAC,380462,79,123.31,88.56
+2026-12-14,Sparerib Cuts,"St Louis Spareribs, POLY",25265,208,209.5,208.61
+2026-12-14,Sparerib Cuts,"St Louis Spareribs, POLY, FZN",41042,223,326.33,258.9
+2026-12-14,Sparerib Cuts,"St Louis Spareribs, VAC",96076,175,299,220.07
+2026-12-14,Sparerib Cuts,"St Louis Spareribs, VAC, FZN",6087,227.97,240,237.45
+2026-12-14,Sparerib Cuts,Trmd Sparerib - LGT,219658,128,172,141.23
+2026-12-14,Sparerib Cuts,Trmd Sparerib - MED,351735,130,177,146.11
+2026-12-14,Sparerib Cuts,"Trmd Sparerib - MED, 1 PC VAC",19818,157,202.5,176.95
+2026-12-14,Sparerib Cuts,"Trmd Sparerib - MED, Poly",5106,181.5,191.5,187.51
+2026-12-14,Trim Cuts,42% Trim Boxed,2100,60.26,74,66.15
+2026-12-14,Trim Cuts,"42% Trim Boxed, FZN",56040,55,61,57.15
+2026-12-14,Trim Cuts,42% Trim Combo,186607,30,49.02,31.88
+2026-12-14,Trim Cuts,72% Trim Boxed,9060,72.81,87,80.02
+2026-12-14,Trim Cuts,"72% Trim Boxed, FZN",31380,59,95.89,61.86
+2026-12-14,Trim Cuts,72% Trim Combo,82593,45,51,45.65
+2026-12-14,Trim Cuts,Picnic Meat Boxed Cushion Out,54900,85,99,90.71
+2026-12-14,Trim Cuts,"Picnic Meat Boxed Cushion Out, FZN",51900,88,95,90.5
+2026-12-14,Trim Cuts,Picnic Meat Combo Cushion In,18280,91.01,112,95.41
+2026-12-14,Trim Cuts,Picnic Meat Combo Cushion Out,436609,63,110,69.8
+2026-12-14,Trim Cuts,Trim w/Trace Combo,171778,31,98.5,39.94
+2026-12-14,Variety Cuts,"Brisket Bones, Full Cut, 30#, FZN",29520,108,126.6,109.59
+2026-12-14,Variety Cuts,"Front Feet, Poly",4020,93.5,101.5,97.03
+2026-12-14,Variety Cuts,"Front Feet, Poly, FZN",50372,69.84,100.5,78.37
+2026-12-14,Variety Cuts,"Hind Feet, Poly",3953,121,126,125.15
+2026-12-14,Variety Cuts,"Hind Feet, Poly, FZN",75990,67,94.5,71.55
+2026-12-14,Variety Cuts,"Hocks, Picnic, Combo",30000,41,48,46.11
+2026-12-14,Variety Cuts,"Hocks, Picnic, Poly, FZN",5024,37.2,106,54.07
+2026-12-14,Variety Cuts,"Tails, Combo",14301,60,62.64,60.37
+2026-12-14,Variety Cuts,"Tails, Poly, FZN",9720,60,91,82.55
+2026-12-14,Variety Cuts,Trimmed Neckbones Gas,30060,68,103,83.72
+2026-12-14,Variety Cuts,Trimmed Neckbones Poly,30330,36,75.5,66.02
+2026-12-14,Variety Cuts,"Trimmed Neckbones Poly, FZN",29700,32,71.5,36.89
+2026-12-14,Variety Cuts,Untrimmed Neckbones Combo,102406,36,45,41.09
+2026-12-14,Variety Cuts,Untrimmed Neckbones Gas,38880,80,137.93,94.11
+2026-12-14,Variety Cuts,Untrimmed Neckbones Poly,5254,90,100,93.69
