@@ -1,12 +1,10 @@
 {
- "built_utc": "2026-12-16T10:05:17+00:00",
+ "built_utc": "2026-12-16T21:53:36+00:00",
  "mode": "daily",
- "ok": false,
- "error": "unexpected response shape: str",
- "latest_report": "2026-12-15",
- "report_days_stored": 809,
+ "ok": true,
+ "error": "",
+ "latest_report": "2026-12-16",
+ "report_days_stored": 810,
  "first_report": "2023-10-12",
- "flags": [
-  "Last run failed: unexpected response shape: str. Showing last good data."
- ]
+ "flags": []
 }
